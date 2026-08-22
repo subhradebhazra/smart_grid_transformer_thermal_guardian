@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <title>Transformer Stats</title>
+</head>
+<body>
+    <h1 id="title">Transformer Overview</h1>
+    <div class="hero">
+        <div class="outer-layer">
+            <div class="inner-layer-1">
+                <div class="comp1">
+                    <div class="comp1-inner">
+                        <h1>Temp.</h1>
+                        <p id="temp"></p>
+                    </div>
+                </div>
+                <div class="comp1">
+                    <div class="comp1-inner">
+                        <h1>Humidity</h1>
+                        <p id="humidity"></p>
+                    </div>
+                </div>
+                <div class="comp1">
+                    <div class="comp1-inner">
+                        <h1>Load</h1>
+                        <p id="load"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="inner-layer-2">
+                <div class="comp2">
+                    <div class="comp2-inner">
+                        <h1>Pump Status</h1>
+                        <p id="pump"></p>
+                    </div>
+                </div>
+                <div class="comp2"  id="comp2-inner-display">
+                    <div class="comp2-inner comp2-inner-display">
+                        <h1 id="status"></h1>
+                    </div>
+                </div>
+                <div class="comp2">
+                    <div class="comp2-inner">
+                        <h1>Power Factor</h1>
+                        <p id="power"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

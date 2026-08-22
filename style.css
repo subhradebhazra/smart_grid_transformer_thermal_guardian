@@ -1,0 +1,81 @@
+body {
+    width: 100%;
+    height: 1080px;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#56C7FF, #649C90);
+}
+
+h1#title{
+    font-family: "Space Grotesk";
+    font-size: 96px;
+    color: #fff;
+    text-shadow: 8px 8px 8px #0000003E;
+}
+
+.hero{
+    width: 1791px;
+    height: 774px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E1FFD9;
+    border-radius: 60px;
+}
+
+.outer-layer{
+    width: 1692px;
+    height: 674px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.inner-layer-1, .inner-layer-2 {
+    display: flex;
+    gap: 50px;
+}
+
+.comp1, .comp2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 8px 8px 23.7px #0000003E;
+    position: relative;
+}
+
+.inner-layer-1 .comp1, 
+.inner-layer-2 .comp2{
+    width: 530px;
+    height: 312px;
+}
+
+.comp1-inner, .comp2-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Krona One";
+}
+
+.comp1-inner h1, .comp2-inner h1{
+    font-size: 25px;
+}
+
+.comp1-inner p, .comp2-inner p{
+    font-size: 60px;
+}
+
+#status{
+    font-size: 50px;
+    position: relative;
+    top: 75%;
+}
